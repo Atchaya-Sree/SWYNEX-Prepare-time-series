@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records with no missing values duplicates or invalid constraints,160 records and all validation checks passed,PASS,test_t01.py
+T02,Missing or empty input,Empty CSV should be detected,EmptyDataError handled successfully,PASS,test_t02.py
+T03,Constraint violation,Negative units and invalid promotion should be detected,1 negative unit and 1 invalid promotion detected,PASS,test_t03.py
